@@ -1,7 +1,10 @@
 {
   "version": "1.0.2",
   "name": "eBay",
-  "marketplaceName": "eBay",
+  "marketplaceName": {
+   "de": "eBay",
+   "en": "eBay"
+   },
   "description": "Über die Anbindung des Online-Marktplatzes eBay wird der automatische Austausch von Artikel- und Auftragsdaten mit PlentyONE ermöglicht, um Artikel auf eBay zu listen.",
   "namespace": "MultiChannelEbay",
   "pluginIcon": "icon_plugin_xs.png",
@@ -14,8 +17,8 @@
   },
   "license": "AGPL-3.0",
   "categories": [
-    3523
+    3881
   ],
   "price": 0.00,
-  "type": "plentyInfo"
+  "type": "plentyinfo"
 }
